@@ -49,6 +49,17 @@ h2 {
 
 .containersoftwares {
   margin-top: 16%;
+  background-color: #0c0a13;
+  padding-bottom: 5%;
+  padding-top: 5%;
+}
+
+.icons p {
+  color: #F5ECE3;
+}
+
+.softwareheader h4 {
+  color: #FECC45;
 }
 
 .star-hidden {
