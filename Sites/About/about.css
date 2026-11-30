@@ -278,3 +278,9 @@ margin-left: 7%;
 .tasterdays-title h4 {
   margin: 0;
 }
+
+@media (min-width: 600px) {
+  .title-item2 {
+    display: none;
+  }
+}
