@@ -5,7 +5,7 @@ const notice = document.getElementById("mobile-notice");
   setTimeout(() => notice.remove(), 600);
  }
 
- Only show on phone-sized screens (delete this check to show for everyone)
+ // Only show on phone-sized screens (delete this check to show for everyone)
  if (window.innerWidth > 768) {
  notice.remove();
  } else {
