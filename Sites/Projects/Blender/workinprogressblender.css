@@ -3,10 +3,27 @@ html, body {
   margin: 0;
 }
 
+.message {
+  display: flex;
+  justify-content: center;
+  margin-top: 5%;
+}
+
+.return {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  background-color: white;
+  border: none;
+}
+
 .legos {
-  position: fixed;
-  inset: 0;
+  position: relative;
+  height: 600px;
   overflow: hidden;
+  padding-top: 7%;
 }
 
 .lego {
