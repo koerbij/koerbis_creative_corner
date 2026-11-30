@@ -1,19 +1,11 @@
-/* From Uiverse.io by jaykdoe */ 
 html, body {
   height: 100%;
   margin: 0;
 }
 
 .legos {
-  height: 100%;
-  width: 100%;
-  margin: 0;
-}
-
-.legos {
-  position: relative;
-  left: 0;
-  top: 0;
+  position: fixed;
+  inset: 0;
   overflow: hidden;
 }
 
