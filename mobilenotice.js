@@ -10,5 +10,5 @@ const notice = document.getElementById("mobile-notice");
  notice.remove();
  } else {
   notice.addEventListener("click", dismiss);
-  setTimeout(dismiss, 5000); // 5 seconds
+  setTimeout(dismiss, 10000); // 5 seconds
  }
