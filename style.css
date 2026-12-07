@@ -86,6 +86,27 @@ nav li:first-child{
   gap: 3%;
 }
 
+.menu-button{
+  display: none;
+}
+
+@media(max-width: 600px){
+  .hideOnMobile{
+    display: none;
+  }
+
+  .sidebar{
+    width: 100%;
+    padding-left: 3%;
+  }
+
+  .menu-button{
+    display: block;
+  }
+}
+
+
+
 #Star-1--Streamline-Core {
   margin-top: 5px;
   margin-right: 30px;
@@ -113,6 +134,12 @@ footer h4 {
 .dropdown {
     position: relative;
   float: left;
+}
+
+@media(max-width: 600px){
+  .dropdown {
+    display: none;
+  }
 }
 
 /* Dropdown button */

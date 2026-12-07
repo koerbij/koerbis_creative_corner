@@ -31,8 +31,8 @@
         </g>
       </svg></li>
 
-      <li><a href="index.html">About Me</a></li>
-      <li><a href="Sites/Skills/skills.html">Skills</a></li>
+      <li class="hideOnMobile"><a href="index.html">About Me</a></li>
+      <li class="hideOnMobile"><a href="Sites/Skills/skills.html">Skills</a></li>
 
       <div class="dropdown">
         <button class="dropbtn">Projects
@@ -45,14 +45,15 @@
         </div>
       </div>
         
-      <li><a href="Sites/Games/gamesstartingscreen.html">Games</a></li>
-      <li><a href="Sites/Arbeitsjournal/Arbeitsjournal.html">Arbeitsjournal</a></li>
-      <li onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="35px" width="35px" fill="black"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
+      <li class="hideOnMobile"><a href="Sites/Games/gamesstartingscreen.html">Games</a></li>
+      <li class="hideOnMobile"><a href="Sites/Arbeitsjournal/Arbeitsjournal.html">Arbeitsjournal</a></li>
+      <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="35px" width="35px" fill="black"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
             </ul>
 
       <ul class="sidebar">
 
-              <li><a href="index.html">About Me</a></li>
+        <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="35px" width="35px" fill="black"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></a></li>
+        <li><a href="index.html">About Me</a></li>
       <li><a href="Sites/Skills/skills.html">Skills</a></li>
 
       <div class="dropdown">
