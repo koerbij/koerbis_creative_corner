@@ -134,6 +134,12 @@ h5 {
  position: relative;
 }
 
+@media(max-width: 600px){
+  .container3 {
+    margin-top: 50%;
+  }
+}
+
 .star-small {
   width: clamp(25px, 4vw, 60px);
 }
@@ -148,6 +154,12 @@ h5 {
   margin-right: 7%;
 }
 
+@media(max-width: 600px){
+  .aboutmetext p {
+    font-size: small;
+  }
+}
+
 .container2 {
   display:flex;
   height: 100%;
@@ -155,6 +167,12 @@ h5 {
   overflow: hidden;
   margin-top: 7%;
   margin-bottom: 5%;
+}
+
+@media(max-width: 600px){
+  .container2{
+    flex-direction: column;
+  }
 }
 
 .experience {
@@ -177,6 +195,16 @@ h5 {
 
 .jobs {
   margin-left: 7%;
+}
+
+@media(max-width: 600px){
+  .text p {
+    font-size: small;
+  }
+
+  .jobs{
+    margin-left: 60%;
+  }
 }
 
 .tasterdays {
